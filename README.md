@@ -4,7 +4,7 @@
 
 I keep software systems running smoothly, and I build simple tools that save people hours of manual work.
 
-I'm based in Surat, India. I started in AI/ML, moved into DevOps, and now I use both together.
+I started in AI/ML, moved into DevOps, and now I use both together.
 
 ## 💼 What I'm doing now
 
