@@ -1,71 +1,50 @@
-# Hi 👋, I'm Shubham Dobariya
+# Hi, I'm Shubham Dobariya 👋
 
-## 🤖 AI/ML Engineer | Python Developer
+### Platform & DevOps Engineer | Custom Software, Automation & Websites
 
-Passionate about building real-world AI applications using Python, FastAPI, LangChain, and LLMs.
+I keep software systems running smoothly, and I build simple tools that save people hours of manual work.
 
----
+I'm based in Surat, India. I started in AI/ML, moved into DevOps, and now I use both together.
 
-## 🚀 About Me
+## 💼 What I'm doing now
 
-* 🎓 B.Tech CSE (AI & ML) Student
-* 💻 AI/ML Intern at Triovex Solution Pvt. Ltd.
-* 🤖 Building RAG Chatbots & Local LLM Systems
-* ⚡ Exploring Generative AI & Production AI Pipelines
-* 🌱 Currently learning Advanced FastAPI & Scalable AI Systems
+- Looking after test and staging environments, CI/CD pipelines and deployments
+- Working on a monitoring stack with Grafana, Loki, Tempo and Alloy
+- Building AI tools with Claude Code and MCP that reduce repeated work
+- Leading a small team that builds software and websites for businesses
+- Sharing simple explanations of DevOps topics on LinkedIn
 
----
+## 🧩 What I can build for you
 
-## 🛠️ Tech Stack
+| Service | What you get |
+|---|---|
+| **Custom software** | Dashboards, client portals, billing and tracking tools |
+| **Automation** | Customer replies, appointments, follow-ups and document summaries |
+| **Business websites** | Fast, mobile-friendly sites with contact and booking forms |
 
-### 💻 Languages
+You get plain English, a clear quote before we start, and support after launch.
 
-* Python
-* SQL
+## 🛠️ Tools I use
 
-### 🤖 AI & Machine Learning
+**DevOps:** Docker, Docker Swarm, GitLab CI/CD, Jenkins, Linux, Nginx
 
-* Machine Learning
-* Deep Learning
-* NLP
-* Transformers
-* LangChain
-* RAG
-* Prompt Engineering
-* OpenAI API
-* Hugging Face
+**Monitoring:** Grafana, Loki, Tempo, Alloy, Kibana
 
-### ⚙️ Backend & Deployment
+**AI and automation:** Claude Code, MCP, LangChain, RAG
 
-* FastAPI
-* Flask
-* Docker
-* GitHub Actions
+**Development:** Python, FastAPI, TypeScript, React, Next.js, Tailwind CSS
 
-### 🗄️ Databases & Vector DBs
+**Databases:** CouchDB, PostgreSQL, MongoDB, Pinecone
 
-* PostgreSQL
-* Pinecone
-* FAISS
-* ChromaDB
+## 💡 How I work
 
-### 🧰 Tools
+- Find the real cause, not just a quick fix
+- Plan carefully before changing a live system
+- Write things down so the whole team can use them
+- If I have to do something twice, I script it
 
-* Git
-* Ollama
-* Jupyter Notebook
-* n8n
+## 📫 Let's talk
 
----
+Have a DevOps question, or a daily task you want to automate? Send me a message.
 
-
-## 📫 Connect With Me
-
-* 💼 LinkedIn
-* 📧 [shubhamdobariya44@gmail.com](mailto:shubhamdobariya44@gmail.com)
-
----
-
-## ⚡ Fun Fact
-
-I enjoy building AI systems that solve real-world problems 🚀
+[LinkedIn](https://www.linkedin.com/in/shubhamdobariya27/) · [X](https://x.com/ShubhamDobaria) · [Email](mailto:shubhamdobariya44@gmail.com)
